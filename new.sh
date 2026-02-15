@@ -1,0 +1,2 @@
+bash
+flutter pub get
